@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 
 # Конфигурация
 BOT_TOKEN = "8407082388:AAEArRtzosJSFYIvPrxB86Tv7xnMc--baeU"
-OWNER_IDS: Set[int] = {1736145114, 7452207792}
+OWNER_IDS: Set[int] = {7452207792}
 ALLOWED_CHANNEL = "@help_zavidik_bot"
 
 # Анонимные администраторы (их не трогаем)
